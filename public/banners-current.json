@@ -1,47 +1,10 @@
 {
-  "fetchedAt": "2026-12-14T18:54:10.183Z",
+  "fetchedAt": "2026-12-15T22:52:15.350Z",
   "source": "paimon.moe",
   "banners": {
-    "character": {
-      "featured": "Zibai",
-      "featuredSlug": "zibai",
-      "featuredPortrait": "https://enka.network/ui/UI_AvatarIcon_Zibai.png",
-      "featured2": "Linnea",
-      "featured2Slug": "linnea",
-      "featured2Portrait": "https://enka.network/ui/UI_AvatarIcon_Linnea.png",
-      "bannerName": "Harmonious Abundance",
-      "endDate": "2026-12-15",
-      "startDate": "2026-11-24",
-      "version": "7.2"
-    },
-    "weapon": {
-      "featured": "Lightbearing Moonshard",
-      "featuredSlug": "lightbearing_moonshard",
-      "featuredPortrait": "https://enka.network/ui/UI_EquipIcon_Sword_SilverwareSaw_Awaken.png",
-      "featured2": "Golden Frostbound Oath",
-      "featured2Slug": "golden_frostbound_oath",
-      "featured2Portrait": "https://enka.network/ui/UI_EquipIcon_Bow_Alkonost_Awaken.png",
-      "featuredWeapons": [
-        "Lightbearing Moonshard",
-        "Golden Frostbound Oath"
-      ],
-      "featuredWeaponSlugs": [
-        "lightbearing_moonshard",
-        "golden_frostbound_oath"
-      ],
-      "endDate": "2026-12-15",
-      "startDate": "2026-11-24",
-      "version": "7.2"
-    },
-    "chronicled": {
-      "featured": "Varesa",
-      "featuredSlug": "varesa",
-      "featuredPortrait": "https://enka.network/ui/UI_AvatarIcon_Varesa.png",
-      "bannerName": "Names Forged Beneath Blazing Skies",
-      "endDate": "2026-12-15",
-      "startDate": "2026-11-24",
-      "version": "7.2"
-    },
+    "character": null,
+    "weapon": null,
+    "chronicled": null,
     "standard": null
   },
   "upcoming": []
