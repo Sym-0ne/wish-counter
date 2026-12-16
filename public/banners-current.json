@@ -1,9 +1,38 @@
 {
-  "fetchedAt": "2026-12-15T22:52:15.350Z",
+  "fetchedAt": "2026-12-16T14:08:15.536Z",
   "source": "paimon.moe",
   "banners": {
-    "character": null,
-    "weapon": null,
+    "character": {
+      "featured": "Anastasya",
+      "featuredSlug": "anastasya",
+      "featuredPortrait": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
+      "featured2": "Danica",
+      "featured2Slug": "danica",
+      "featured2Portrait": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
+      "bannerName": "Darkest Night Turns to Dawn",
+      "endDate": "2027-01-05",
+      "startDate": "2026-12-16",
+      "version": "7.3"
+    },
+    "weapon": {
+      "featured": "Silverdawn",
+      "featuredSlug": "silverdawn",
+      "featuredPortrait": null,
+      "featured2": "Torrents Of Spring",
+      "featured2Slug": "torrents_of_spring",
+      "featured2Portrait": null,
+      "featuredWeapons": [
+        "Silverdawn",
+        "Torrents Of Spring"
+      ],
+      "featuredWeaponSlugs": [
+        "silverdawn",
+        "torrents_of_spring"
+      ],
+      "endDate": "2027-01-05",
+      "startDate": "2026-12-16",
+      "version": "7.3"
+    },
     "chronicled": null,
     "standard": null
   },

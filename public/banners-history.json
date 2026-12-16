@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T22:52:15.353Z",
+  "fetchedAt": "2026-12-16T14:08:15.538Z",
   "character": [
     {
       "startMs": 1601222400000,
@@ -1417,6 +1417,19 @@
       "version": "7.2",
       "bannerName": "Harmonious Abundance",
       "phase": 2
+    },
+    {
+      "startMs": 1797372000000,
+      "endMs": 1799143199000,
+      "featured": "Anastasya",
+      "featuredSlug": "anastasya",
+      "featuredPortrait": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
+      "featured2": "Danica",
+      "featured2Slug": "danica",
+      "featured2Portrait": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
+      "version": "7.3",
+      "bannerName": "Darkest Night Turns to Dawn",
+      "phase": 1
     }
   ],
   "weapon": [
@@ -2714,6 +2727,18 @@
       "featured2Slug": "golden_frostbound_oath",
       "featured2Portrait": "https://enka.network/ui/UI_EquipIcon_Bow_Alkonost_Awaken.png",
       "version": "7.2",
+      "bannerName": "Epitome Invocation"
+    },
+    {
+      "startMs": 1797372000000,
+      "endMs": 1799143199000,
+      "featured": "Silverdawn",
+      "featuredSlug": "silverdawn",
+      "featuredPortrait": null,
+      "featured2": "Torrents Of Spring",
+      "featured2Slug": "torrents_of_spring",
+      "featured2Portrait": null,
+      "version": "7.3",
       "bannerName": "Epitome Invocation"
     }
   ],
