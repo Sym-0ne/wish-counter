@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T08:59:55.246Z",
+  "fetchedAt": "2026-12-20T09:11:15.448Z",
   "source": "paimon.moe",
   "banners": {
     "character": {
@@ -17,10 +17,10 @@
     "weapon": {
       "featured": "Silverdawn",
       "featuredSlug": "silverdawn",
-      "featuredPortrait": null,
+      "featuredPortrait": "https://enka.network/ui/UI_EquipIcon_Bow_Ullr_Awaken.png",
       "featured2": "Torrents Of Spring",
       "featured2Slug": "torrents_of_spring",
-      "featured2Portrait": null,
+      "featured2Portrait": "https://enka.network/ui/UI_EquipIcon_Claymore_Anchor_Awaken.png",
       "featuredWeapons": [
         "Silverdawn",
         "Torrents Of Spring"
